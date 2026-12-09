@@ -1,0 +1,62 @@
+{
+ "slug": "gossip-tea-lady-elizabeth",
+ "biz": "Gossip & Tea with Lady Elizabeth",
+ "detail_name": "Gossip \\u0026 Tea",
+ "matched_name": "Gossip & Tea",
+ "matched_addr": "12708 Montana Ave Ste A10, El Paso, TX 79938",
+ "fid": "0x86e74743ca5b61f5:0x467efadd74a4ef19",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-08T21:40:00-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdi5lmKPTl3XFLYEwmuq4UTGOdOOb3LCDbjwOJNFO4dAeQn-4V7cGtBaDZtDJx7uyBN4xc95UPyLRgVxirEgxhCJt7yJbTXrax5m7uy3YNJnISbD8kKKRM1up4YeuWtluGxH-iejDe0aDVZ=w900-h675-p-k-no",
+   "bytes": 114414,
+   "w": 900,
+   "h": 675,
+   "sha256": "c85a10138f8d44ff"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdBKqtg317PtUwABs2-bgvuocKxad2bbm_dm9uJOyK0nK9xY79P-v7WQ7tlMBlzVVPCXkARXQ79fg16jVLpJVKOUGm6dVTBDxY8h8AWa7IxftjdVb3qIT-kOAqdOlVSiCvx4Ji3DntSSNxB=w900-h675-p-k-no",
+   "bytes": 130105,
+   "w": 900,
+   "h": 675,
+   "sha256": "7e438469c8752e72"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdSwTe4IMGtCVDma8dPtxXVzhA84Yuzo_Ks8-DWcWScBpmX1UF9V8dAMIURxiqRbF21P8vVPj1oU_YNjEYOf_xScdiA_3XUQq-p9tLG9YWCkzlwdllAxCoFYTyDeYaSr8QN5Lvdi8IlLLk=w900-h675-p-k-no",
+   "bytes": 123112,
+   "w": 900,
+   "h": 675,
+   "sha256": "cbd230764b752003"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLd_lycR1NQQqj4SjQullySRJw4nXTFgWszcP8Z6xM92xQVJPfQGnc47Q_oSPgHh9HB2OyzE9KmMsstcxXUIwvoyuEKaZoHfyF_Lmhg56lA19PIn0z9lhIo1WLMiCsAr1bm5ZGG9mnMJVrCg=w900-h675-p-k-no",
+   "bytes": 97834,
+   "w": 900,
+   "h": 675,
+   "sha256": "5bea9aa1ff8c3c0c"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLdvmSK-TXQ_-1m8Nd3WVh961IbGJ8f_7TbVbDsKoaf6YdnlP9FfmAYb6dOyHTwn7_u5jo1AI0xXqB2qUzNPSTLqLzwkYG2V1nr-YbAVd3LPMXcv8NB_Lvi7LB9RRekmykUA8FZoKFfKM2M=w900-h675-p-k-no",
+   "bytes": 173635,
+   "w": 900,
+   "h": 675,
+   "sha256": "03ea552f60d91b53"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AABkmLctA_nWBwYHAzUxzILAEVqetctqbiDu8Pwqio7wJIUWHcXoIkKdRVXu-QxbYplviS_OX84VsRPW9EPtI5zfk4SGexTP0aX5bGtR9HACtKAn9BIR10l0Hn2WGrGFaTc2Z3AzoFOZvEkrED6J=w900-h675-p-k-no",
+   "bytes": 118683,
+   "w": 900,
+   "h": 675,
+   "sha256": "d0395abf42eb767b"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
