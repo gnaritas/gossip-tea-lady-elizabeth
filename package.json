@@ -1,0 +1,12 @@
+{
+  "name": "gossip-tea-lady-elizabeth-site",
+  "version": "1.0.0",
+  "description": "Gossip & Tea with Lady Elizabeth — El Paso TX (t_092e389b) template-v2 static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
